@@ -8,10 +8,10 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.11"
-django = "^5.0.4"
+django = "^5.1.15"
 pre-commit = "^3.7.0"
 pytest = "^8.1.1"
-requests = "^2.31.0"
+requests = "^2.32.4"
 census = "^0.8.21"
 pandas = "^2.2.2"
 psycopg2-binary = "2.9.6"
